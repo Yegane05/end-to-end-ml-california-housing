@@ -12,7 +12,7 @@ The project covers the full ML lifecycle: exploratory data analysis, stratified 
 * **Features:** 9 input features (`longitude`, `latitude`, `housing_median_age`, `total_rooms`, `total_bedrooms` with 207 missing values, `population`, `households`, `median_income`, and categorical `ocean_proximity`)
 * **Target:** `median_house_value` (continuous regression)
 * **Primary Metric:** Root Mean Squared Error (RMSE)
-* ![California Housing Map](california_housing_map.jpg)
+* ![California Housing Map](california_housing_map.png)
 
 ---
 
